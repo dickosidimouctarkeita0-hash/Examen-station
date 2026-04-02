@@ -10,7 +10,7 @@
 #include <SPIFFS.h>
 #include <FS.h>
 
-// WIFI 2
+// Mon wifi3
 const char* ssid = "UNIFI_IDO1";
 const char* password = "42Bidules!";
 
